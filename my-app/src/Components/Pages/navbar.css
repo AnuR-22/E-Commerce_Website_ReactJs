@@ -1,0 +1,7 @@
+.HomepageImage{
+  mix-blend-mode: multiply;
+  background-color: transparent;
+  max-width: 100%;
+  max-height: 80%;
+   padding:20px;
+}
